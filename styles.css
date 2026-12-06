@@ -63,13 +63,10 @@
   overflow: hidden;
 }
 
-.chapter-diff-merge .cm-mergeView,
-.chapter-diff-merge .cm-mergeViewEditors {
+/* Let both editors grow inside a single, synchronized scroll container. */
+.chapter-diff-merge .cm-mergeView {
   height: 100%;
-}
-
-.chapter-diff-merge .cm-editor {
-  height: 100%;
+  overflow: auto;
 }
 
 .chapter-diff-merge .cm-deletedLine .cm-changedText {

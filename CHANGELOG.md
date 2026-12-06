@@ -2,6 +2,11 @@
 
 All notable changes to Chapter Diff are documented in this file.
 
+## 0.3.2 — 2026-12-06
+
+- Fixed a scrolling issue that clipped long comparisons, including after
+  expanding unchanged lines. Both sides scroll together again.
+
 ## 0.3.1 — 2026-09-01
 
 - Matched Obsidian Git's split diff highlighting more closely with subtle

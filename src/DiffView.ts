@@ -22,10 +22,6 @@ function editorExtensions() {
     lineNumbers(),
     drawSelection(),
     EditorView.lineWrapping,
-    EditorView.theme({
-      "&": { height: "100%" },
-      ".cm-scroller": { overflow: "auto" },
-    }),
   ];
 }
 
